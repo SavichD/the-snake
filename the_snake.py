@@ -77,14 +77,13 @@ class Snake(GameObject):
 
     def __init__(self,
                  length=1,
-                 positions=[(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)],
                  direction=RIGHT,
                  next_direction=None,
                  last=None,
                  body_color=SNAKE_COLOR):
         super().__init__(body_color)
         self.lenght = length
-        self.positions = positions
+        self.positions = [(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)]
         self.direction = direction
         self.next_direction = next_direction
         self.body_color = body_color
