@@ -1,5 +1,5 @@
-
 import pygame
+
 from random import randint, choice
 
 # Константы для размеров поля и сетки:
